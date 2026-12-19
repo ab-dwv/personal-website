@@ -62,6 +62,11 @@
 
 .post-page article > * { position: relative; }
 
+.post-page article img {
+  max-width: 100%;
+  height: auto;
+}
+
 .post-page article > h2 {
   font-size: clamp(2rem, 5vw, 3.2rem);
 }

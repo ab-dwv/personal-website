@@ -26,9 +26,9 @@
 
     <nav class="main-nav" aria-label="Main navigation">
         <div class="site-shell nav-inner">
-            <a href="posts.html" aria-current="page">Posts</a>
+            <a href="posts.html">Posts</a>
             <a href="gallery.html">Gallery</a>
-            <a href="essays.html">Essays</a>
+            <a href="essays.html" aria-current="page">Essays</a>
             <a href="about.html">About</a>
         </div>
     </nav>
@@ -36,14 +36,13 @@
     <main class="site-shell page-content">
         <header class="page-intro">
             <p class="section-label">Essays</p>
-            <h2>Essays</h2>
+            <h2 id="essays-heading">Essays</h2>
             <p>For thoughts that require a little more articulation.</p>
         </header>
-        <section class="archive-list" aria-label="Post archive">
+        <section class="archive-list" aria-labelledby="essays-heading">
             <article class="archive-entry">
                 <p class="post-meta">SEPTEMBER 2026</p>
-                <h3><a href="https://ab-dwv.github.io/personal-website/essays.html">Lorem ipsum dolor sit amet.</a>
-                </h3>
+                <h3>Lorem ipsum dolor sit amet.</h3>
                 <p>This is the first essay Lorem ipsum dolor sit amet consectetur, adipisicing elit. Est libero, odit voluptatibus dignissimos cupiditate illo voluptates quo ducimus rerum sapiente.</p>
             </article>
         </section>
